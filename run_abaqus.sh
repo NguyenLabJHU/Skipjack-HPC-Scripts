@@ -26,4 +26,4 @@ module load intel-oneapi-compilers/2026.1.0
 module list
 echo ''Got $SLURM_NTASKS processors.''
 
-abaqus job=your_input_file.inp user=your_use_subroutine.f cpus=$SLURM_CPUS_PER_TASK mp_mode=threads scratch=.interactive
+abaqus job=your_input_file.inp user=your_use_subroutine.f cpus=$SLURM_CPUS_PER_TASK mp_mode=threads scratch=. interactive
