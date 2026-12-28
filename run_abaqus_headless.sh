@@ -28,12 +28,6 @@ module list
 echo ''Got $SLURM_NTASKS processors.''
 
 abaqus cae noGUI=YOUR_INPUT_FILE
-###############################################################################
-# now sleep until lock file disappears
-###############################################################################
-sleep 60
-while [ -f ${ABAQUS_JOBNAME}.lck ]; do
-sleep 5
 done
 
 
