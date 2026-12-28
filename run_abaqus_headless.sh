@@ -12,6 +12,9 @@
 
 . /etc/bashrc
 
+export LANG=en_US.UTF-8
+export LC_ALL=en_US.UTF-8
+
 echo "Working Directory = $(pwd)"
 echo ""
 echo "Number of Nodes Allocated      = $SLURM_JOB_NUM_NODES"
@@ -23,9 +26,10 @@ module purge
 
 module load abaqus
 module load intel-oneapi-compilers/2026.1.0
-module load mesa
+module load GCC/13.2.0      
 module list
 echo ''Got $SLURM_NTASKS processors.''
+unset LANG
 
 abaqus cae noGUI=YOUR_INPUT_FILE
 done
