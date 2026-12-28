@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=YOUR_INPUT_FILE
+#SBATCH --job-name=YOUR_JOB_NAME
 #SBATCH --partition=low
 #SBATCH --mail-type=BEGIN,END,FAIL # Mail events (NONE, BEGIN, END, FAIL, ALL)
 #SBATCH --nodes=1
